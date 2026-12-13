@@ -1,13 +1,11 @@
-# RetroPulse Visualizer
+# ClassicVibe
 
 Lightweight desktop audio visualizer and Spotify mini-controller written in C++ with a classic early-2000s metallic player interface. Captures system audio in real time via WASAPI Loopback.
 
-(https://github.com/user-attachments/assets/5162bf84-2971-4017-a7e4-df46f6f6117b)
+https://github.com/user-attachments/assets/5162bf84-2971-4017-a7e4-df46f6f6117b
 
 ## Download
-👉 **[Download Latest Release (.exe for Windows)](https://github.com/vasiliiiiiiiiiiiiiii/S
-https://github.com/user-attachments/assets/5162bf84-2971-4017-a7e4-df46f6f6117b
-releases/latest)**
+👉 **[Download Latest Release (.exe for Windows)](https://github.com/vasiliiiiiiiiiiiiiii/ClassicVibe/releases/latest)**
 
 ## Features
 * **4 Real-Time Visualizations:** Bars & Waves, Plasma Tunnel, Alchemy, and 3D Warp Starfield (`F4`).
