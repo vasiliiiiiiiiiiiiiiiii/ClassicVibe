@@ -5,7 +5,7 @@ Lightweight desktop audio visualizer and Spotify mini-controller written in C++ 
 https://github.com/user-attachments/assets/5162bf84-2971-4017-a7e4-df46f6f6117b
 
 ## Download
-👉 **[Download Latest Release (.exe for Windows)](https://github.com/vasiliiiiiiiiiiiiiii/ClassicVibe/releases/latest)**
+👉 **[Download Latest Release (.exe for Windows)](https://github.com/vasiliiiiiiiiiiiiiiiii/ClassicVibe/releases)**
 
 ## Features
 * **4 Real-Time Visualizations:** Bars & Waves, Plasma Tunnel, Alchemy, and 3D Warp Starfield (`F4`).
